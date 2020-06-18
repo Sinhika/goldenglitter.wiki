@@ -37,15 +37,15 @@ The Red Gold Powered Rails act as normal rails in that they do not change the sp
 There are some additional features. The storage blocks for Erubescent and Scarlatite Gold glow. Erubescent Gold blocks glow only dimly, being a little brighter than moonlight. However, Scarlatite Gold blocks glow as bright as a jack-o-lantern, and will thus prevent nearby mob spawning.  
 
 All four blocks plus the rails have particles. These are configurable in the config file.  
-`B:"Make Erubescent Gold Blocks sparkle, true or false"=true
+`B:"Make Erubescent Gold Blocks sparkle, true or false"=true`
 
-B:"Make Hephaestan Gold Blocks sparkle, true or false"=true
+`B:"Make Hephaestan Gold Blocks sparkle, true or false"=true`
 
-B:"Make Red Gold Rails sparkle: true or false?"=true
+`B:"Make Red Gold Rails sparkle: true or false?"=true`
 
-B:"Make Rose Gold Blocks Hideous, false or true"=false
+`B:"Make Rose Gold Blocks Hideous, false or true"=false`
 
-B:"Make Scarlatite Gold Blocks sparkle, true or false"=true`  
+`B:"Make Scarlatite Gold Blocks sparkle, true or false"=true`  
 
 By default “Make Rose Gold Blocks Hideous” is false. If this is set to true, Rose Gold blocks will have a cloud of hearts. This is really intended for creative mode, unless you want to build your villagers a Tunnel of Love. The three options for “sparkle” make the Erubescent Gold block emit a small cloud of redstone particles, and Scarlatite Gold block will emit a larger cloud of redstone particles, along with a smaller cloud of white sparkles, while Hephaestan Gold emits redstone particles and flames. These can be disabled if it helps computer performance, but are set to true by default.  
 
