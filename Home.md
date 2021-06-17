@@ -53,5 +53,5 @@ For those who enjoy redstone circuits. Erubescent, Scarlatite, and Hephaestan Go
 
 The Hephaestan sword harnesses the power of of the forge's flame. Being struck by the sword will ignite targets for a short time. (This is similar to the Fyrite sword from Netherrocks, but the fire does not last as long, and it cannot be used like a flint & steel.)  
 
-Lastly, Erubescent, Scarlatite, and Hephaestan Gold can affect werewolves from the "Mo' Creatures" mod. This can be disabled with a boolean in the config file.  
+(Obsolete and no longer implemented) ~~Lastly, Erubescent, Scarlatite, and Hephaestan Gold can affect werewolves from the "Mo' Creatures" mod. This can be disabled with a boolean in the config file.~~  
 
