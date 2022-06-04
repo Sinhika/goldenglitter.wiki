@@ -1,5 +1,5 @@
 # Golden Glitter
-Golden Glitter is a plug-in to Simple Ores that add three new gold-based alloys. They are low-power, early game alloys, though two can be useful for those who play with redstone circuitry.  
+Golden Glitter is a plug-in to Simple Ores that adds four new gold-based alloys. They are low-power, early game alloys, though two can be useful for those who play with redstone circuitry.  
 
 The alloys are Rose Gold, which is a copper alloy designed for early game, general use. The alloys Erubescent Gold, Scarlatite Gold, and Hephaestan Gold make powerful, though slightly brittle, swords, pickaxes, axes, and shovels (no hoes or armor).  
 
@@ -29,7 +29,7 @@ Erubescent, Scarlatite, and Hephaestan Gold cannot be used to make armor, as it 
 
 All recipes are standard, and support Ore Registry "sticks". Note that skeletons and zombies can appear with all Rose Gold equipment, as well as Erubescent or Scarlatite Gold swords (Not implemented).  
 
-An additional use of Erubescent and Scarlatite Gold is to infuse the Red Gold alloys into the rails, making them a source of redstone power. Using a shapeless recipe, mix three regular Rail blocks with an Erubescent Gold ingot, or seven with a Scarlatite Gold ingot.  
+An additional use of Erubescent and Scarlatite Gold is to infuse the Red Gold alloys into the rails, making them a source of redstone power. Using a shapeless recipe, mix three regular Rail blocks with an Erubescent Gold ingot, or eight with a Scarlatite Gold ingot.  
 ![rail recipes](https://raw.githubusercontent.com/Sinhika/goldenglitter/1.15/images/RedRailCrafting.png)  
 
 The Red Gold Powered Rails act as normal rails in that they do not change the speed of a minecart, or activate special minecarts. However, they emit a continuous redstone charge up to 15 blocks. These can activate adjacent Activator or Powered rails, as well as other redstone circuitry / items. Also, Red Gold Rails emit a light as bright as a Jack-o-lantern (luminance 1.0), which help keep rail shafts well lit. Red Gold Rails can be straight, or will curve, unlike other special rails--however, they cannot be switched. (They are sources of redstone power, so any corners are permanently powered by the rail itself and cannot be switched 'off').
