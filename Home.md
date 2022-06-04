@@ -49,7 +49,7 @@ All four blocks plus the rails have particles. These are configurable in the con
 
 By default “Make Rose Gold Blocks Hideous” is false. If this is set to true, Rose Gold blocks will have a cloud of hearts. This is really intended for creative mode, unless you want to build your villagers a Tunnel of Love. The three options for “sparkle” make the Erubescent Gold block emit a small cloud of redstone particles, and Scarlatite Gold block will emit a larger cloud of redstone particles, along with a smaller cloud of white sparkles, while Hephaestan Gold emits redstone particles and flames. These can be disabled if it helps computer performance, but are set to true by default.  
 
-For those who enjoy redstone circuits. Erubescent, Scarlatite, and Hephaestan Gold blocks emit a permanent redstone pulse. A Scarlatite Gold block emits a pulse up to eleven (11) blocks away, while Erubescent Gold emits a pulse seven (7) blocks. Hephaestan only emits a charge for five (5) blocks. By comparison, a redstone block emits a pulse 15 blocks.  
+For those who enjoy redstone circuits. Erubescent, Scarlatite, and Hephaestan Gold blocks emit a permanent redstone signal. A Scarlatite Gold block emits a signal of strength eleven (11), while Erubescent Gold emits a signal of strength seven (7). Hephaestan only emits a signal of strength five (5). By comparison, a redstone block emits a signal of strength 15.  
 
 The Hephaestan sword harnesses the power of of the forge's flame. Being struck by the sword will ignite targets for a short time. (This is similar to the Fyrite sword from Netherrocks, but the fire does not last as long, and it cannot be used like a flint & steel.)  
 
